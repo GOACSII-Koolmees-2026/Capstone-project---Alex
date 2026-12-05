@@ -1,0 +1,101 @@
+district_code	district	district_th	year	deaths	motorcycle_deaths
+1001	Phra Nakhon	พระนคร	2024	0	0
+1002	Dusit	ดุสิต	2024	19	6
+1003	Nong Chok	หนองจอก	2024	35	29
+1004	Bang Rak	บางรัก	2024	8	5
+1005	Bang Khen	บางเขน	2024	20	13
+1006	Bang Kapi	บางกะปิ	2024	11	10
+1007	Pathum Wan	ปทุมวัน	2024	18	6
+1008	Pom Prap Sattru Phai	ป้อมปราบศัตรูพ่าย	2024	12	7
+1009	Phra Khanong	พระโขนง	2024	6	5
+1010	Min Buri	มีนบุรี	2024	26	23
+1011	Lat Krabang	ลาดกระบัง	2024	32	30
+1012	Yan Nawa	ยานนาวา	2024	11	10
+1013	Samphanthawong	สัมพันธวงศ์	2024	0	0
+1014	Phaya Thai	พญาไท	2024	2	1
+1015	Thon Buri	ธนบุรี	2024	16	8
+1016	Bangkok Yai	บางกอกใหญ่	2024	4	4
+1017	Huai Khwang	ห้วยขวาง	2024	9	7
+1018	Khlong San	คลองสาน	2024	4	2
+1019	Taling Chan	ตลิ่งชัน	2024	15	12
+1020	Bangkok Noi	บางกอกน้อย	2024	27	14
+1021	Bang Khun Thian	บางขุนเทียน	2024	16	11
+1022	Phasi Charoen	ภาษีเจริญ	2024	11	8
+1023	Nong Khaem	หนองแขม	2024	7	4
+1024	Rat Burana	ราษฎร์บูรณะ	2024	19	9
+1025	Bang Phlat	บางพลัด	2024	5	3
+1026	Din Daeng	ดินแดง	2024	3	3
+1027	Bueng Kum	บึงกุ่ม	2024	8	7
+1028	Sathon	สาทร	2024	4	2
+1029	Bang Sue	บางซื่อ	2024	9	9
+1030	Chatuchak	จตุจักร	2024	27	25
+1031	Bang Kho Laem	บางคอแหลม	2024	13	3
+1032	Prawet	ประเวศ	2024	17	13
+1033	Khlong Toei	คลองเตย	2024	19	11
+1034	Suan Luang	สวนหลวง	2024	16	14
+1035	Chom Thong	จอมทอง	2024	7	7
+1036	Don Mueang	ดอนเมือง	2024	15	9
+1037	Ratchathewi	ราชเทวี	2024	11	5
+1038	Lat Phrao	ลาดพร้าว	2024	8	7
+1039	Watthana	วัฒนา	2024	4	2
+1040	Bang Khae	บางแค	2024	17	12
+1041	Lak Si	หลักสี่	2024	21	9
+1042	Sai Mai	สายไหม	2024	50	22
+1043	Khan Na Yao	คันนายาว	2024	12	7
+1044	Saphan Sung	สะพานสูง	2024	8	8
+1045	Wang Thonglang	วังทองหลาง	2024	8	7
+1046	Khlong Sam Wa	คลองสามวา	2024	11	11
+1047	Bang Na	บางนา	2024	16	12
+1048	Thawi Watthana	ทวีวัฒนา	2024	16	9
+1049	Thung Khru	ทุ่งครุ	2024	6	5
+1050	Bang Bon	บางบอน	2024	16	9
+1001	Phra Nakhon	พระนคร	2025	0	0
+1002	Dusit	ดุสิต	2025	19	4
+1003	Nong Chok	หนองจอก	2025	24	16
+1004	Bang Rak	บางรัก	2025	6	3
+1005	Bang Khen	บางเขน	2025	19	14
+1006	Bang Kapi	บางกะปิ	2025	10	10
+1007	Pathum Wan	ปทุมวัน	2025	12	3
+1008	Pom Prap Sattru Phai	ป้อมปราบศัตรูพ่าย	2025	2	2
+1009	Phra Khanong	พระโขนง	2025	5	3
+1010	Min Buri	มีนบุรี	2025	18	17
+1011	Lat Krabang	ลาดกระบัง	2025	27	25
+1012	Yan Nawa	ยานนาวา	2025	7	3
+1013	Samphanthawong	สัมพันธวงศ์	2025	2	0
+1014	Phaya Thai	พญาไท	2025	3	2
+1015	Thon Buri	ธนบุรี	2025	14	8
+1016	Bangkok Yai	บางกอกใหญ่	2025	1	0
+1017	Huai Khwang	ห้วยขวาง	2025	19	15
+1018	Khlong San	คลองสาน	2025	10	7
+1019	Taling Chan	ตลิ่งชัน	2025	7	6
+1020	Bangkok Noi	บางกอกน้อย	2025	10	7
+1021	Bang Khun Thian	บางขุนเทียน	2025	35	27
+1022	Phasi Charoen	ภาษีเจริญ	2025	12	6
+1023	Nong Khaem	หนองแขม	2025	7	5
+1024	Rat Burana	ราษฎร์บูรณะ	2025	8	4
+1025	Bang Phlat	บางพลัด	2025	10	5
+1026	Din Daeng	ดินแดง	2025	4	3
+1027	Bueng Kum	บึงกุ่ม	2025	7	7
+1028	Sathon	สาทร	2025	5	3
+1029	Bang Sue	บางซื่อ	2025	11	9
+1030	Chatuchak	จตุจักร	2025	24	21
+1031	Bang Kho Laem	บางคอแหลม	2025	12	7
+1032	Prawet	ประเวศ	2025	13	10
+1033	Khlong Toei	คลองเตย	2025	13	4
+1034	Suan Luang	สวนหลวง	2025	14	10
+1035	Chom Thong	จอมทอง	2025	10	10
+1036	Don Mueang	ดอนเมือง	2025	13	7
+1037	Ratchathewi	ราชเทวี	2025	12	7
+1038	Lat Phrao	ลาดพร้าว	2025	11	8
+1039	Watthana	วัฒนา	2025	4	2
+1040	Bang Khae	บางแค	2025	18	8
+1041	Lak Si	หลักสี่	2025	13	6
+1042	Sai Mai	สายไหม	2025	49	18
+1043	Khan Na Yao	คันนายาว	2025	10	8
+1044	Saphan Sung	สะพานสูง	2025	6	5
+1045	Wang Thonglang	วังทองหลาง	2025	7	6
+1046	Khlong Sam Wa	คลองสามวา	2025	16	13
+1047	Bang Na	บางนา	2025	21	12
+1048	Thawi Watthana	ทวีวัฒนา	2025	16	11
+1049	Thung Khru	ทุ่งครุ	2025	8	8
+1050	Bang Bon	บางบอน	2025	20	13
